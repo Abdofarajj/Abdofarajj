@@ -61,6 +61,8 @@ p { margin: 0 0 1em; }
 .intro { isolation: isolate; display: grid; grid-template-columns: 1fr auto; gap: 3rem; align-items: start; padding-block: clamp(4rem, 10vw, 8rem) clamp(3rem, 7vw, 5rem); }
 .intro__name { font: 700 clamp(2.6rem, 7vw, 5.25rem)/1.02 var(--sans); letter-spacing: -0.025em; margin-bottom: 2rem; }
 .intro__lede { font: 400 clamp(1.3rem, 2.3vw, 1.65rem)/2.2 var(--serif); max-width: 40ch; margin-bottom: 1.5rem; }
+.intro__note { font: 400 .9rem/1.5 var(--sans); color: var(--muted); max-width: 60ch; margin: -.5rem 0 1.75rem; }
+.intro__swatch { display: inline-block; width: .9em; height: .7em; vertical-align: -0.05em; margin-right: .4em; border: 1.5px solid var(--mark); background: var(--mark-tint); border-radius: 2px; }
 .intro__body { color: var(--muted); max-width: 56ch; }
 .intro__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
 .intro__avatar { width: clamp(120px, 16vw, 220px); border-radius: 50%; background: var(--sheet); border: 1px solid var(--rule); }
